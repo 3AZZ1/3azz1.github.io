@@ -7,6 +7,9 @@ enableRobotsTXT = true
 [pagination]
   pagerSize = 10
 
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
+
 [params]
   env = "production"
   author = "Salah Eddine RAGGUI"
@@ -16,17 +19,31 @@ enableRobotsTXT = true
   ShowCodeCopyButtons = true
   ShowToc = true
 
-[params.homeInfoParams]
-  Title = "Identity security, from both sides"
-  Content = "I'm Salah Eddine, an identity security engineer with an offensive background (CRTP). This blog documents my public lab: Active Directory, AD CS and Entra ID. How identities get compromised, how to detect it, and how to fix it."
+  [params.assets]
+    favicon = "/favicon.ico"
+    apple_touch_icon = "/apple-touch-icon.png"
 
-[[params.socialIcons]]
-  name = "github"
-  url = "https://github.com/3AZZ1"
+  [params.profileMode]
+    enabled = true
+    title = "Salah Eddine RAGGUI"
+    subtitle = "Identity security engineer · Active Directory & Entra ID · Ex-pentest (CRTP). How identities get compromised, how to detect it, how to fix it."
 
-[[params.socialIcons]]
-  name = "linkedin"
-  url = "https://www.linkedin.com/in/raggui-salah-eddine"
+    [[params.profileMode.buttons]]
+      name = "Posts"
+      url = "/posts/"
+    [[params.profileMode.buttons]]
+      name = "Lab on GitHub"
+      url = "https://github.com/3AZZ1"
+    [[params.profileMode.buttons]]
+      name = "About"
+      url = "/about/"
+
+  [[params.socialIcons]]
+    name = "github"
+    url = "https://github.com/3AZZ1"
+  [[params.socialIcons]]
+    name = "linkedin"
+    url = "https://www.linkedin.com/in/raggui-salah-eddine"
 
 [menu]
   [[menu.main]]
@@ -41,3 +58,11 @@ enableRobotsTXT = true
     name = "Tags"
     url = "/tags/"
     weight = 3
+  [[menu.main]]
+    name = "Search"
+    url = "/search/"
+    weight = 4
+  [[menu.main]]
+    name = "Archives"
+    url = "/archives/"
+    weight = 5

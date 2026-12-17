@@ -1,0 +1,13 @@
+:root {
+  --accent: #2f81f7;
+}
+.post-content a,
+.entry-content a {
+  color: var(--accent);
+}
+.button {
+  border: 1px solid var(--accent);
+}
+.post-content code {
+  border-radius: 4px;
+}
